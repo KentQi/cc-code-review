@@ -2,3 +2,8 @@ node_modules/
 *.log
 .cc-loop/
 *.pid
+
+# Internal audit/test evidence: kept in this local checkout, not published to the repository.
+docs/04-test/
+docs/README.md
+audit/

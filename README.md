@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Node](https://img.shields.io/badge/node-%E2%89%A520-brightgreen)
 
-[English](README.en.md) | 简体中文 · [CHANGELOG](CHANGELOG.md) · [文档索引](docs/README.md) · [Releases](https://github.com/KentQi/cc-code-review/releases)
+[English](README.en.md) | 简体中文 · [CHANGELOG](CHANGELOG.md) · [Releases](https://github.com/KentQi/cc-code-review/releases)
 
 **EN**: An MCP server that calls Claude Code's own `/code-review` (low..high, including `--fix`) or runs a fleet pipeline with the same three-phase structure claude's playbook uses (8/10 parallel finder subagents, one verifier per surviving candidate, one sweep finder; findings ≥ 75 of 0–100). Reviews — PR / branch / working dir / last commit, effort `low→max` — from ZCode or any MCP client, full report back. Works with a CC-Switch-style local gateway, direct OAuth login, or an API key, on Windows and macOS, with the standalone CLI or the desktop-app-embedded CLI. Nothing is installed into Claude Code. Ships as an Agent Plugins v1.0.0 package (`plugin.json` + `skills/` + `mcp.json`), so conforming harnesses can load the skill and the MCP server from one directory.
 

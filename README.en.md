@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Node](https://img.shields.io/badge/node-%E2%89%A520-brightgreen)
 
-English | [简体中文](README.md) · [CHANGELOG](CHANGELOG.md) · [Docs index](docs/README.md) · [Releases](https://github.com/KentQi/cc-code-review/releases)
+English | [简体中文](README.md) · [CHANGELOG](CHANGELOG.md) · [Releases](https://github.com/KentQi/cc-code-review/releases)
 
 An MCP server that wraps **Claude Code's code-review capability** so ZCode (or any MCP client) can call it directly:
 ZCode → MCP → `claude -p` (headless) → claude's built-in `/code-review` (low..high, including `--fix`) or the inline fleet pipeline (max: 10 finders + one verifier per surviving candidate + sweep) → the report comes back to ZCode as-is → ZCode fixes the code based on the findings → call again to re-verify.
